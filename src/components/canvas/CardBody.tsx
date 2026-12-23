@@ -376,7 +376,6 @@ function ContactCard() {
         <a href={`mailto:${profile.email}`} className="mt-2 block font-display text-2xl italic text-accent" {...noDrag}>
           {profile.email}
         </a>
-        <p className="mt-1 text-[13px] text-ink-soft">{profile.phone}</p>
         <div className="mt-4 flex gap-2" {...noDrag}>
           <a href={profile.links.linkedin} target="_blank" rel="noreferrer" className="rounded-lg bg-[#0a66c2] px-3 py-1.5 text-[12px] font-medium text-white">in · LinkedIn</a>
           <a href={profile.links.github} target="_blank" rel="noreferrer" className="rounded-lg border border-line px-3 py-1.5 text-[12px]">GitHub</a>
