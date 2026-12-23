@@ -7,7 +7,6 @@ export const profile = {
   tagline:
     "I'm a developer from Kakinada. I take apps from a rough sketch all the way to the Play Store — for real clients, not just side projects.",
   location: "Kakinada, Andhra Pradesh, India",
-  phone: "+91 9494429963",
   email: "vijaypardhu17@gmail.com",
   summary:
     "I did a diploma in computer engineering, then jumped into B.Tech CS through lateral entry — but most of what I actually know came from building and breaking real things. For the last six months I've been at Knight21 Digital Hub shipping production apps for real clients: Flutter on mobile, React and Laravel on the web, all deployed to Linux VPS and the Play Store. I use Claude and Gemini every day to move faster, but I own every decision that ships.",
