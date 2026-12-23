@@ -504,7 +504,6 @@ export default function Portfolio() {
               <a href={`mailto:${profile.email}`} className="link-underline text-ink">{profile.email}</a>
               <a href={profile.links.github} target="_blank" rel="noreferrer" className="link-underline">GitHub ↗</a>
               <a href={profile.links.linkedin} target="_blank" rel="noreferrer" className="link-underline">LinkedIn ↗</a>
-              <a href={`tel:${profile.phone}`} className="link-underline">{profile.phone}</a>
             </div>
           </Reveal>
         </section>
